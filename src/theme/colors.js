@@ -1,0 +1,102 @@
+const colors = {
+  primary: '#2563EB',
+  secondary: '#0F766E',
+  accent: '#F59E0B',
+  primaryButton: '#2563EB',
+  secondaryButton: '#F3F4F6',
+  danger: '#DC2626',
+  success: '#16A34A',
+  warning: '#F97316',
+  info: '#0EA5E9',
+  primaryText: '#111827',
+  secondaryText: '#4B5563',
+  mutedText: '#6B7280',
+  border: '#E5E7EB',
+  divider: '#E5E7EB',
+  cardBorder: '#D1D5DB',
+  cardShadow: 'rgba(15,23,42,0.08)',
+  header: '#FFFFFF',
+  navigation: '#FFFFFF',
+  bottomNavigation: '#F9FAFB',
+  activeIcon: '#2563EB',
+  inactiveIcon: '#9CA3AF',
+  inputBorder: '#D1D5DB',
+  inputFocus: '#60A5FA',
+  badgeColors: {
+    info: '#0EA5E9',
+    success: '#16A34A',
+    warning: '#FBBF24',
+    danger: '#EF4444',
+    neutral: '#6B7280',
+  },
+  statusColors: {
+    active: '#10B981',
+    pending: '#F59E0B',
+    paused: '#F97316',
+    closed: '#6B7280',
+  },
+  progressColors: {
+    track: '#E5E7EB',
+    fill: '#2563EB',
+  },
+  chartColors: {
+    series1: '#2563EB',
+    series2: '#0EA5E9',
+    series3: '#F97316',
+    series4: '#10B981',
+  },
+  tagColors: {
+    default: '#E5E7EB',
+    info: '#DBEAFE',
+    success: '#DCFCE7',
+    warning: '#FEF3C7',
+    danger: '#FEE2E2',
+  },
+  notificationColors: {
+    info: '#DBEAFE',
+    success: '#DCFCE7',
+    warning: '#FEF3C7',
+    danger: '#FEE2E2',
+  },
+  modalColors: {
+    background: '#FFFFFF',
+    border: '#D1D5DB',
+    overlay: 'rgba(15,23,42,0.5)',
+  },
+  drawerColors: {
+    background: '#FFFFFF',
+    border: '#E5E7EB',
+  },
+  tableColors: {
+    row: '#FFFFFF',
+    header: '#F9FAFB',
+    border: '#E5E7EB',
+  },
+  hoverColors: {
+    surface: '#F3F4F6',
+    button: '#1D4ED8',
+  },
+  focusColors: {
+    ring: '#93C5FD',
+  },
+  disabledColors: {
+    background: '#F9FAFB',
+    text: '#9CA3AF',
+    border: '#D1D5DB',
+  },
+  linkColors: {
+    default: '#2563EB',
+    hover: '#1D4ED8',
+  },
+  avatarBorder: '#E5E7EB',
+  skeletonColors: {
+    base: '#F3F4F6',
+    highlight: '#E5E7EB',
+  },
+  loaderColors: {
+    primary: '#2563EB',
+    secondary: '#DBEAFE',
+  },
+}
+
+export default colors
